@@ -170,15 +170,15 @@ export default function App() {
   return (
     <div className="site-shell relative min-h-screen">
       <DotField
-        gradientFrom="#5227FF"
-        gradientTo="#FF9FFC"
+        gradientFrom="#153C54"
+        gradientTo="#B7E4F0"
         dotRadius={1.5}
         dotSpacing={14}
         cursorRadius={240}
         bulgeStrength={0.6}
         glowRadius={160}
         pattern="grid"
-        glowColor="#ffffff"
+        glowColor="#E8F7FB"
         gradientAngle={135}
         twist={0}
         glowIntensity={0.8}
@@ -255,7 +255,7 @@ export default function App() {
           <Reveal className="hero-card-wrap">
             <div className="lanyard" aria-hidden="true"><span className="lanyard-loop" /><span className="lanyard-strap" /><span className="lanyard-clip"><i /></span></div>
             <FlipCard
-              front={<div className="badge-front"><img src="/prisha.jpg" alt="Prisha Rawat" /><div className="badge-photo-shade" /><div className="badge-slot" /><div className="badge-front-copy"><p className="badge-front-name">PRISHA RAWAT</p><p className="badge-front-sub">B.Tech CSE <span>|</span> VIT Vellore</p><span className="open-badge"><i /> Open to opportunities</span><span className="badge-scribble">Prisha</span><span className="badge-barcode" aria-hidden="true"><i /><i /><i /><i /><i /><i /><i /><i /><i /><i /></span></div></div>}
+              front={<div className="badge-front"><img className="badge-portrait-main" src="/prisha.jpg" alt="Prisha Rawat" /><div className="badge-photo-shade" /><div className="badge-slot" /><div className="badge-front-copy"><p className="badge-front-name">PRISHA RAWAT</p><p className="badge-front-sub">B.Tech CSE <span>|</span> VIT Vellore</p><span className="open-badge"><i /> Open to opportunities</span><span className="badge-scribble">Prisha</span><span className="badge-barcode" aria-hidden="true"><i /><i /><i /><i /><i /><i /><i /><i /><i /><i /></span></div></div>}
               back={<BackContent />}
               axis="y"
               flipOnClick
@@ -272,8 +272,8 @@ export default function App() {
               width={300}
               height={400}
               radius={22}
-              background="#1c1c1e"
-              color="#f5f5f5"
+              background="#102839"
+              color="#edf7fa"
               shadow
               shadowColor="#000000"
               shadowOpacity={0.45}

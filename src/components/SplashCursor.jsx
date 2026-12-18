@@ -45,7 +45,7 @@ export default function SplashCursor({
     };
   }, [clickSplash]);
 
-  const color = rainbow ? 'rgba(255,255,255,.75)' : 'rgba(184,163,255,.72)';
+  const color = rainbow ? 'rgba(235,249,252,.78)' : 'rgba(173,222,237,.78)';
   const scale = Math.max(0.7, Math.min(1.4, size * (0.88 + force * 0.12)));
   const opacity = Math.max(0.12, Math.min(0.8, 0.42 * intensity * Math.max(0.4, shading)));
   const swirlClass = swirl > 0 ? 'splash-cursor has-swirl' : 'splash-cursor';

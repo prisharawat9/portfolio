@@ -1,19 +1,19 @@
 # Portfolio Requirements
 
 ## Goal
-Build a React + Tailwind portfolio website for Prisha Rawat with sections for Hero, About, Projects, Skills and Contact. Use the supplied dark-violet visual reference and make the result responsive.
+Build a React + Tailwind portfolio for Prisha Rawat with Hero, About, Projects, Skills and Contact sections. Keep the site responsive and use a midnight-navy and glacier-blue visual palette.
 
 ## Global experience
-- Persistent interactive dot-field background, violet-to-pink gradient, grid pattern and white cursor glow; use a bespoke canvas implementation with the supplied settings.
-- Subtle SplashCursor-inspired interaction with a non-rainbow hue, cursor trail and click ripple.
+- Persistent interactive dot-field background with a midnight-navy-to-glacier-blue gradient, grid pattern and pale icy cursor glow.
+- Subtle SplashCursor-inspired interaction with a non-rainbow glacier-blue hue, cursor trail and click ripple.
 - Responsive navigation links to About, Projects, Skills and Contact.
 - Respect keyboard access and reduced-motion preferences.
 
-## Hero
+## Hero and ID badge
 - Introduce Prisha Rawat as a Computer Science & Engineering student at Vellore Institute of Technology (VIT Vellore).
-- Use an asymmetrical, editorial dark-violet layout.
-- Add a lanyard ID badge instead of a circular portrait. It has a lavender strap and clip, top slot notch, rounded corners and lilac / light-blue / rose details.
-- The badge is a draggable, tiltable, glare-enabled 3D card, flips around the Y axis on click/tap, and scales down responsively. Front: supplied portrait, “PRISHA RAWAT”, “B.Tech CSE | VIT Vellore”, “Open to opportunities” badge, plus a small “Tap to flip” hint. Back: compact, tidy, no scrolling.
+- Use an asymmetrical editorial layout on a midnight-navy background, with glacier-blue accents.
+- Add a lanyard ID badge instead of a circular portrait, with a cool glacier-blue strap and clip, a slot notch and rounded corners.
+- The badge is a draggable, tiltable, glare-enabled 3D card, flips around the Y axis on click/tap, and scales responsively. Use the supplied photo as a full-bleed portrait-oriented card image, keeping Prisha's face unobscured and avoiding distortion; the lower name/details area may blend in over a glacier-blue fade. Front: photo, “PRISHA RAWAT”, “B.Tech CSE | VIT Vellore”, “Open to opportunities” badge, plus a small “Tap to flip” hint. Back: compact, tidy, no scrolling.
 - The badge back includes: Prisha Rawat; B.Tech CSE (CGPA 8.97/10), Vellore Institute of Technology, 2024–2028; passion for projects that solve real-life problems with engineering knowledge; 2nd place at Sense Hackathon (350+ teams); Top 20 of 2000 at Code2Create; Geniemode Global Tech Intern (Dec 2025–Jan 2026); BIT Mesra Research Intern (2026: Van Mitra wildlife-intrusion detection and Digital India Twin AI tourism); Radisys Industrial Training (networking, 5G); Design Head, Dream Merchants Club (VIT); skill chips for Java, Python, C, C++, JavaScript, SQL, React Native, Flutter, Git, Docker, Figma, DSA, OOP, DBMS, OS; Machine Learning, Advanced Learning Algorithms and Supervised ML certifications.
 
 ## About

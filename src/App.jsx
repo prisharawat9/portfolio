@@ -4,6 +4,8 @@ import {
   ArrowDownRight,
   ArrowRight,
   ArrowUpRight,
+  ChevronLeft,
+  ChevronRight,
   Code2,
   GraduationCap,
   Menu,
@@ -57,6 +59,44 @@ const projects = [
     tags: ['Offline-First', 'Drones', 'Incident Mapping'],
     tone: 'blue',
     glyph: '⌘',
+  },
+];
+
+const experiences = [
+  {
+    company: 'Geniemode Global Pvt Ltd',
+    short: 'Geniemode',
+    role: 'Tech Intern',
+    period: 'Dec 2025–Jan 2026',
+    description: 'Built problem-solving and technical skills through hands-on engineering tasks.',
+  },
+  {
+    company: 'BIT Mesra',
+    short: 'BIT Mesra',
+    role: 'Research Intern',
+    period: '2026',
+    projects: [
+      {
+        name: 'Van Mitra',
+        description: 'Software + hardware system detecting wildlife intrusion in farmland across 16 animal species. Delivers real-time alerts with live footage, geofencing, and medical/financial aid modules.',
+      },
+      {
+        name: 'Digital India Twin',
+        description: 'AI immersive tourism that adapts to location, time, weather, festivals, language, and interests—with a 3D map, AR history, a 22+ language guide, and gamified exploration.',
+      },
+    ],
+  },
+  {
+    company: 'Radisys',
+    short: 'Radisys',
+    role: 'Industrial Training Intern',
+    description: 'Trained in networking, 5G (NR architecture, RACH), OSI/TCP-IP, SDLC, and software testing.',
+  },
+  {
+    company: 'Dream Merchants Club (VIT)',
+    short: 'Dream Merchants',
+    role: 'Design Head',
+    description: 'Designed posters and promotional content for club events, boosting branding and engagement.',
   },
 ];
 
@@ -143,6 +183,63 @@ function Reveal({ children, className = '' }) {
   return <div className={`reveal ${className}`}>{children}</div>;
 }
 
+function ExperienceCarousel() {
+  const [activeIndex, setActiveIndex] = useState(0);
+  const active = experiences[activeIndex];
+  const showExperience = (index) => setActiveIndex((index + experiences.length) % experiences.length);
+
+  return (
+    <div className="experience-carousel">
+      <div className="experience-carousel-top">
+        <span className="experience-track-label">CAREER JOURNAL <i /> {String(experiences.length).padStart(2, '0')} ENTRIES</span>
+        <div className="experience-controls" role="group" aria-label="Experience carousel controls">
+          <button type="button" className="experience-arrow" aria-label="Previous experience" onClick={() => showExperience(activeIndex - 1)}><ChevronLeft size={17} /></button>
+          <span className="experience-count" aria-live="polite">{String(activeIndex + 1).padStart(2, '0')} <i /> {String(experiences.length).padStart(2, '0')}</span>
+          <button type="button" className="experience-arrow" aria-label="Next experience" onClick={() => showExperience(activeIndex + 1)}><ChevronRight size={17} /></button>
+        </div>
+      </div>
+
+      <article className="experience-card" aria-live="polite" aria-atomic="true">
+        <div className="experience-card-rail" aria-hidden="true">
+          <span className="experience-card-number">{String(activeIndex + 1).padStart(2, '0')}</span>
+          <span className="experience-rail-line" />
+          <span className="experience-orbit"><i /></span>
+        </div>
+        <div className="experience-card-content">
+          <div className="experience-role-meta"><span>{active.role}</span>{active.period && <><i />{active.period}</>}</div>
+          <h3>{active.company}</h3>
+          {active.description && <p className="experience-description">{active.description}</p>}
+          {active.projects && (
+            <div className="experience-projects">
+              {active.projects.map((project) => (
+                <div className="experience-project" key={project.name}>
+                  <h4>{project.name}</h4>
+                  <p>{project.description}</p>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      </article>
+
+      <div className="experience-picker" role="group" aria-label="Choose an experience">
+        {experiences.map((experience, index) => (
+          <button
+            type="button"
+            className={index === activeIndex ? 'experience-pick is-active' : 'experience-pick'}
+            key={experience.company}
+            aria-label={`Show ${experience.company}`}
+            aria-pressed={index === activeIndex}
+            onClick={() => showExperience(index)}
+          >
+            <span>{String(index + 1).padStart(2, '0')}</span>{experience.short}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -225,6 +322,7 @@ export default function App() {
           </button>
           <nav className={menuOpen ? 'primary-nav is-open' : 'primary-nav'} aria-label="Primary navigation">
             <a href="#about" onClick={closeMenu}>About</a>
+            <a href="#experience" onClick={closeMenu}>Experience</a>
             <a href="#projects" onClick={closeMenu}>Projects</a>
             <a href="#skills" onClick={closeMenu}>Skills</a>
             <a href="#contact" className="nav-contact" onClick={closeMenu}>Contact <ArrowUpRight size={13} /></a>
@@ -283,7 +381,7 @@ export default function App() {
           </Reveal>
 
           <a className="hero-scroll" href="#about" aria-label="Scroll to about section"><span>SCROLL TO EXPLORE</span><ArrowDown size={14} /></a>
-          <div className="hero-index" aria-hidden="true"><span>01</span> / 05</div>
+          <div className="hero-index" aria-hidden="true"><span>01</span> / 06</div>
         </section>
 
         <section className="about section-wrap section-pad" id="about">
@@ -305,10 +403,20 @@ export default function App() {
           </Reveal>
         </section>
 
+        <section className="experience section-wrap section-pad" id="experience">
+          <Reveal>
+            <div className="experience-heading-row">
+              <SectionHeading index="02" eyebrow="WHERE I’VE LEARNED BY DOING" title="Work in" accent="progress." />
+              <p className="section-aside">Engineering, research, networks<br />and a little design along the way.</p>
+            </div>
+            <ExperienceCarousel />
+          </Reveal>
+        </section>
+
         <section className="projects section-wrap section-pad" id="projects">
           <Reveal>
             <div className="projects-heading-row">
-              <SectionHeading index="02" eyebrow="SELECTED WORK" title="Ideas into" accent="impact." />
+              <SectionHeading index="03" eyebrow="SELECTED WORK" title="Ideas into" accent="impact." />
               <p className="section-aside">A few things I’ve built<br />and learned along the way.</p>
             </div>
             <div className="project-grid">
@@ -330,7 +438,7 @@ export default function App() {
         <section className="skills section-wrap section-pad" id="skills">
           <Reveal>
             <div className="skills-heading-row">
-              <SectionHeading index="03" eyebrow="TOOLS I WORK WITH" title="My creative" accent="toolkit." />
+              <SectionHeading index="04" eyebrow="TOOLS I WORK WITH" title="My creative" accent="toolkit." />
               <div className="skills-intro"><Code2 size={17} /><span>Tools change. The fun is<br />in learning how to use them.</span></div>
             </div>
             <div className="skills-list">
@@ -347,7 +455,7 @@ export default function App() {
         <section className="contact section-wrap section-pad" id="contact">
           <Reveal className="contact-panel">
             <div className="contact-ornament" aria-hidden="true"><span /><span /><span /></div>
-            <div className="section-kicker"><span>04</span><span className="kicker-line" />OPEN CHANNEL</div>
+            <div className="section-kicker"><span>05</span><span className="kicker-line" />OPEN CHANNEL</div>
             <h2>Have an idea?<br /><em>Let’s make it matter.</em></h2>
             <p>Always open to talking about projects, ideas and building things that make a difference.</p>
             <a className="button button-primary contact-button" href="mailto:?subject=Let%E2%80%99s%20build%20something%20meaningful">Start a conversation <ArrowUpRight size={16} /></a>

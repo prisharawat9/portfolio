@@ -1,12 +1,12 @@
 # Portfolio Requirements
 
 ## Goal
-Build a React + Tailwind portfolio for Prisha Rawat with Hero, About, Projects, Skills and Contact sections. Keep the site responsive and use a midnight-navy and glacier-blue visual palette.
+Build a React + Tailwind portfolio for Prisha Rawat with Hero, About, Experience, Projects, Skills and Contact sections. Keep the site responsive and use a midnight-navy and glacier-blue visual palette.
 
 ## Global experience
 - Persistent interactive dot-field background with a midnight-navy-to-glacier-blue gradient, grid pattern and pale icy cursor glow.
 - Subtle SplashCursor-inspired interaction with a non-rainbow glacier-blue hue, cursor trail and click ripple.
-- Responsive navigation links to About, Projects, Skills and Contact.
+- Responsive navigation links to About, Experience, Projects, Skills and Contact.
 - Respect keyboard access and reduced-motion preferences.
 
 ## Hero and ID badge
@@ -19,6 +19,13 @@ Build a React + Tailwind portfolio for Prisha Rawat with Hero, About, Projects, 
 ## About
 Use the supplied philosophy: “I believe the best way to learn technology is to build with it. I'm fascinated by how a simple idea, well executed, becomes a solution to a real-world problem. I experiment, challenge conventional approaches and bring ideas to life; coding is about understanding problems and finding better ways. I explore, build, break, learn and build again, treating every project as a chance to go beyond the classroom and create purposeful solutions.”
 Education: B.Tech Computer Science & Engineering, Vellore Institute of Technology.
+
+## Experience
+Show all four supplied roles in a dedicated, responsive Experience section with an accessible, manually controlled text carousel. Provide previous/next controls and direct role selection; do not use the example carousel's unavailable placeholder image paths.
+- **Geniemode Global Pvt Ltd — Tech Intern — Dec 2025–Jan 2026:** Built problem-solving and technical skills through hands-on engineering tasks.
+- **BIT Mesra — Research Intern — 2026:** Van Mitra is a software + hardware system detecting wildlife intrusion in farmland (16 animal species), with real-time alerts, live footage, geofencing, and medical/financial aid modules. Digital India Twin is an AI immersive tourism platform adapting to location, time, weather, festivals, language, and interests, via a 3D map, AR history, a 22+ language guide, and gamified exploration.
+- **Radisys — Industrial Training Intern:** Training in networking, 5G (NR architecture, RACH), OSI/TCP-IP, SDLC, and software testing. No date was supplied.
+- **Dream Merchants Club (VIT) — Design Head:** Designed posters and promotional content for club events, boosting branding and engagement.
 
 ## Projects
 1. **AirSense** — Python, MediaPipe, Speech Recognition, TCP Sockets, Multithreading. Touchless gesture-control OS automation using MediaPipe hand tracking, PyAutoGUI and a custom TCP pipeline, with no extra hardware. Tags: Hand Tracking, PyAutoGUI.

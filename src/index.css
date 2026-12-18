@@ -234,7 +234,7 @@ button { font: inherit; }
 .badge-front > img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 33%; pointer-events: none; }
 .badge-photo-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(16, 25, 29, 0) 36%, rgba(16, 25, 29, .08) 54%, rgba(236, 242, 244, .93) 75%, #ebf1f4 100%); }
 .badge-slot { position: absolute; z-index: 2; top: 13px; left: 50%; width: 45px; height: 8px; transform: translateX(-50%); border-radius: 6px; background: rgba(79, 99, 106, .33); box-shadow: inset 0 1px 2px rgba(26, 39, 44, .13); }
-.badge-front-copy { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; height: 120px; padding: 35px 22px 14px; }
+.badge-front-copy { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; height: 92px; padding: 8px 18px 8px; }
 .badge-front-name { margin: 0; color: #19282e; font: 800 21px/.98 "DM Sans", sans-serif; letter-spacing: .045em; }
 .badge-front-sub { margin: 6px 0 0; color: #657378; font-size: 10px; }
 .badge-front-sub span { color: #a1b3ba; padding-inline: 2px; }
@@ -369,7 +369,7 @@ button { font: inherit; }
 
 
 /* Full-bleed portrait badge with a glacier-blue details fade. */
-.badge-front { background: #0b2030; }
+.badge-front { background: #c9c4b4; }
 .badge-front > .badge-portrait-main {
   position: absolute;
   z-index: 1;
@@ -378,17 +378,16 @@ button { font: inherit; }
   width: 100%;
   height: 100%;
   padding: 0;
-  object-fit: cover;
-  object-position: center 24%;
-  transform: scale(1.08) translateY(-17%);
-  transform-origin: center center;
-  filter: saturate(.92) contrast(1.02);
+  object-fit: contain;
+  object-position: center center;
+  transform: none;
+  filter: saturate(1) contrast(1.01);
   pointer-events: none;
 }
 .badge-front .badge-photo-shade {
   z-index: 2;
-  background: linear-gradient(180deg, rgba(5,18,30,.02) 0%, rgba(5,18,30,.02) 72%, rgba(229,242,246,.42) 81%, rgba(229,242,246,.96) 88%, #e5f2f6 100%);
+  background: linear-gradient(180deg, rgba(7,21,34,.02) 0%, rgba(7,21,34,.01) 70%, rgba(229,242,246,.06) 100%);
 }
 .badge-front-copy {
-  background: linear-gradient(180deg, rgba(229,242,246,0) 0%, rgba(229,242,246,.94) 42%, #e5f2f6 70%);
+  background: linear-gradient(180deg, rgba(229,242,246,.34) 0%, rgba(229,242,246,.55) 45%, rgba(229,242,246,.68) 100%);
 }

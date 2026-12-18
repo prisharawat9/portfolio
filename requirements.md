@@ -35,3 +35,4 @@ Education: B.Tech Computer Science & Engineering, Vellore Institute of Technolog
 
 ## Contact
 Show the invitation: “Always open to talking about projects, ideas and building things that make a difference.” Do not invent an email address or social profile because none was supplied.
+- The badge is a draggable, tiltable, glare-enabled 3D card, flips around the Y axis on click/tap, and scales responsively. Show the entire supplied portrait inside the card without cropping or distortion; the lower name/details area sits over a translucent glacier-blue panel so the photo remains visible behind it. Front: photo, “PRISHA RAWAT”, “B.Tech CSE | VIT Vellore”, “Open to opportunities” badge, plus a small “Tap to flip” hint. Back: compact, tidy, no scrolling.

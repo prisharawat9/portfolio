@@ -255,7 +255,7 @@ export default function App() {
           <Reveal className="hero-card-wrap">
             <div className="lanyard" aria-hidden="true"><span className="lanyard-loop" /><span className="lanyard-strap" /><span className="lanyard-clip"><i /></span></div>
             <FlipCard
-              front={<div className="badge-front"><img className="badge-portrait-main" src="/prisha.jpg" alt="Prisha Rawat" /><div className="badge-photo-shade" /><div className="badge-slot" /><div className="badge-front-copy"><p className="badge-front-name">PRISHA RAWAT</p><p className="badge-front-sub">B.Tech CSE <span>|</span> VIT Vellore</p><span className="open-badge"><i /> Open to opportunities</span><span className="badge-scribble">Prisha</span><span className="badge-barcode" aria-hidden="true"><i /><i /><i /><i /><i /><i /><i /><i /><i /><i /></span></div></div>}
+              front={<div className="badge-front"><img className="badge-portrait-main" src="/prisha.webp" alt="Prisha Rawat" /><div className="badge-photo-shade" /><div className="badge-slot" /><div className="badge-front-copy"><p className="badge-front-name">PRISHA RAWAT</p><p className="badge-front-sub">B.Tech CSE <span>|</span> VIT Vellore</p><span className="open-badge"><i /> Open to opportunities</span><span className="badge-scribble">Prisha</span><span className="badge-barcode" aria-hidden="true"><i /><i /><i /><i /><i /><i /><i /><i /><i /><i /></span></div></div>}
               back={<BackContent />}
               axis="y"
               flipOnClick

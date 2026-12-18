@@ -4,7 +4,7 @@
 A single-page, responsive React portfolio for Prisha Rawat. The static Vite app presents her background, selected projects, skills and contact invitation; it needs no server or database.
 
 ## Design direction
-The current visual direction is a midnight-navy developer portfolio with glacier-blue light, an interactive blue dot field, and a lanyard ID card with a face-safe, full-bleed portrait.
+The current visual direction is a midnight-navy developer portfolio with glacier-blue light, an interactive blue dot field, and a lanyard ID card showing the entire supplied portrait without cropping.
 
 - **Design movement:** Editorial digital portfolio with a restrained arctic / neo-noir atmosphere.
 - **Core principles:** Make the work legible; use motion as a response, not decoration; keep the page personal; let the cool-blue atmosphere unify project stories.
@@ -25,6 +25,6 @@ The current visual direction is a midnight-navy developer portfolio with glacier
 - `src/components/SplashCursor.jsx`: lightweight pointer-follow and click-ripple treatment.
 - `src/components/FlipCard.jsx`: accessible, configurable 3D flip card with tilt, glare, drag and tap support.
 - `src/App.jsx`: semantic one-page sections and all supplied portfolio content.
-- `src/index.css`: theme tokens, layout, responsive behavior, full-bleed portrait badge and reduced-motion styles.
-- `public/prisha.jpg`: portrait cropped from the user-supplied reference screenshot for the ID badge, not a generated likeness.
+- `src/index.css`: theme tokens, layout, responsive behavior, uncropped portrait badge with a translucent glacier-blue details panel, and reduced-motion styles.
+- `public/prisha.webp`: the full-resolution portrait supplied by the user for the ID badge; used without image modification.
 - No external API, persistence, backend or database is used.

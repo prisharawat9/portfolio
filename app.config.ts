@@ -1,3 +1,3 @@
 export default {
-  logoUrl: "./public/prisha.jpg",
+  logoUrl: "./public/prisha.webp",
 };

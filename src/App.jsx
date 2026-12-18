@@ -4,8 +4,6 @@ import {
   ArrowDownRight,
   ArrowRight,
   ArrowUpRight,
-  ChevronLeft,
-  ChevronRight,
   Code2,
   GraduationCap,
   Menu,
@@ -14,6 +12,7 @@ import {
 import DotField from './components/DotField';
 import FlipCard from './components/FlipCard';
 import SplashCursor from './components/SplashCursor';
+import CircularCarousel from './components/CircularCarousel';
 
 const projects = [
   {
@@ -186,57 +185,78 @@ function Reveal({ children, className = '' }) {
 function ExperienceCarousel() {
   const [activeIndex, setActiveIndex] = useState(0);
   const active = experiences[activeIndex];
-  const showExperience = (index) => setActiveIndex((index + experiences.length) % experiences.length);
+  const carouselItems = experiences.map((experience) => ({
+    title: experience.company,
+    subtitle: experience.role,
+    metadata: experience.period,
+  }));
 
   return (
-    <div className="experience-carousel">
-      <div className="experience-carousel-top">
-        <span className="experience-track-label">CAREER JOURNAL <i /> {String(experiences.length).padStart(2, '0')} ENTRIES</span>
-        <div className="experience-controls" role="group" aria-label="Experience carousel controls">
-          <button type="button" className="experience-arrow" aria-label="Previous experience" onClick={() => showExperience(activeIndex - 1)}><ChevronLeft size={17} /></button>
-          <span className="experience-count" aria-live="polite">{String(activeIndex + 1).padStart(2, '0')} <i /> {String(experiences.length).padStart(2, '0')}</span>
-          <button type="button" className="experience-arrow" aria-label="Next experience" onClick={() => showExperience(activeIndex + 1)}><ChevronRight size={17} /></button>
-        </div>
-      </div>
-
-      <article className="experience-card" aria-live="polite" aria-atomic="true">
-        <div className="experience-card-rail" aria-hidden="true">
-          <span className="experience-card-number">{String(activeIndex + 1).padStart(2, '0')}</span>
-          <span className="experience-rail-line" />
-          <span className="experience-orbit"><i /></span>
-        </div>
-        <div className="experience-card-content">
-          <div className="experience-role-meta"><span>{active.role}</span>{active.period && <><i />{active.period}</>}</div>
-          <h3>{active.company}</h3>
-          {active.description && <p className="experience-description">{active.description}</p>}
-          {active.projects && (
-            <div className="experience-projects">
-              {active.projects.map((project) => (
-                <div className="experience-project" key={project.name}>
-                  <h4>{project.name}</h4>
-                  <p>{project.description}</p>
+    <CircularCarousel
+      items={carouselItems}
+      activeIndex={activeIndex}
+      onActiveIndexChange={setActiveIndex}
+      preset="cylinder"
+      intro="rise"
+      cardWidth={220}
+      aspectRatio={1}
+      speed={14}
+      captions={false}
+      gap={25}
+      tilt={-5}
+      curve={1}
+      perspective={2500}
+      autoplay="drift"
+      interval={3}
+      direction="left"
+      momentum={0.6}
+      snap
+      pauseOnHover
+      focusOnClick
+      draggable
+      parallax={0.3}
+      stretch={0.5}
+      fadeColor="#071522"
+      depthFade={0.55}
+      innerShade={0.6}
+      cornerRadius={12}
+    >
+      {({ isPaused }) => (
+        <>
+          <div className="experience-picker" role="group" aria-label="Choose a work experience">
+            {experiences.map((experience, index) => (
+              <button
+                type="button"
+                className={index === activeIndex ? 'experience-pick is-active' : 'experience-pick'}
+                key={experience.company}
+                aria-label={`Show ${experience.company}`}
+                aria-pressed={index === activeIndex}
+                onClick={() => setActiveIndex(index)}
+              >
+                <span>{String(index + 1).padStart(2, '0')}</span><span>{experience.short}</span>
+              </button>
+            ))}
+          </div>
+          <article className="experience-card experience-detail" aria-live={isPaused ? 'polite' : 'off'} aria-atomic="true">
+            <div className="experience-card-content">
+              <div className="experience-role-meta"><span>{active.role}</span>{active.period && <><i />{active.period}</>}</div>
+              <h3>{active.company}</h3>
+              {active.description && <p className="experience-description">{active.description}</p>}
+              {active.projects && (
+                <div className="experience-projects">
+                  {active.projects.map((project) => (
+                    <div className="experience-project" key={project.name}>
+                      <h4>{project.name}</h4>
+                      <p>{project.description}</p>
+                    </div>
+                  ))}
                 </div>
-              ))}
+              )}
             </div>
-          )}
-        </div>
-      </article>
-
-      <div className="experience-picker" role="group" aria-label="Choose an experience">
-        {experiences.map((experience, index) => (
-          <button
-            type="button"
-            className={index === activeIndex ? 'experience-pick is-active' : 'experience-pick'}
-            key={experience.company}
-            aria-label={`Show ${experience.company}`}
-            aria-pressed={index === activeIndex}
-            onClick={() => showExperience(index)}
-          >
-            <span>{String(index + 1).padStart(2, '0')}</span>{experience.short}
-          </button>
-        ))}
-      </div>
-    </div>
+          </article>
+        </>
+      )}
+    </CircularCarousel>
   );
 }
 

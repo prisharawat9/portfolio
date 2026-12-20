@@ -113,7 +113,9 @@ const experiences = [
     company: 'Dream Merchants Club (VIT)',
     short: 'Dream Merchants',
     role: 'Design Head',
-    description: 'Designed posters and promotional content for club events, boosting branding and engagement.',
+    period: '2025–2026',
+    description: 'Served as Design Head from 2025 to 2026, helping create the posters needed to promote events and college fests at VIT. I worked with club members to shape visual ideas into clear, engaging event creatives and support consistent club branding.',
+    reflection: 'The role strengthened my teamwork and collaboration, along with communication, time management, and adaptability. Coordinating with others and working toward event timelines taught me how to balance creative ideas with practical requirements.',
   },
 ];
 

@@ -259,7 +259,7 @@ function ExperienceCarousel() {
           </div>
           <article className="experience-card experience-detail" aria-live={isPaused ? 'polite' : 'off'} aria-atomic="true">
             <div className="experience-card-content">
-              <div className="experience-role-meta"><span>{active.role}</span>{active.period && <><i />{active.period}</>}</div>
+              <div className="experience-role-meta"><span className={active.role === 'Design Head' ? 'experience-role-highlight' : undefined}>{active.role}</span>{active.period && <><i />{active.period}</>}</div>
               <h3>{active.company}</h3>
               {active.description && <p className="experience-description">{active.description}</p>}
               {active.projects && (

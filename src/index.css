@@ -210,6 +210,11 @@ button { font: inherit; }
 .experience-project { padding: 14px 15px 13px; border: 1px solid rgba(206, 236, 248, .1); border-radius: 10px; background: rgba(223, 244, 250, .035); }
 .experience-project h4 { margin: 0 0 6px; color: #d6edf5; font: 500 14px var(--serif); }
 .experience-project p { margin: 0; color: #9fadb3; font-size: 11px; line-height: 1.7; }
+.experience-project .experience-feature-list { display: grid; gap: 6px; margin: 12px 0; padding-left: 17px; color: #a8b8bf; font-size: 11px; line-height: 1.65; }
+.experience-project .experience-feature-list li::marker { color: #a9ddef; }
+.experience-project .experience-project-stack { display: grid; gap: 5px; padding-top: 10px; border-top: 1px solid rgba(206, 236, 248, .09); color: #c0dbe4; font-size: 10px; overflow-wrap: anywhere; }
+.experience-project-stack strong { color: #849ba4; font: 8px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.experience-follow-up { max-width: 800px; margin: 15px 0 0; color: #aab8be; font-size: 12px; line-height: 1.8; }
 
 .projects { border-bottom: 1px solid var(--line); }
 .projects-heading-row, .skills-heading-row { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 47px; }

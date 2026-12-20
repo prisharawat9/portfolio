@@ -66,8 +66,9 @@ const experiences = [
     company: 'Geniemode Global Pvt Ltd',
     short: 'Geniemode',
     role: 'Tech Intern',
-    period: 'Dec 2025–Jan 2026',
-    description: 'Built problem-solving and technical skills through hands-on engineering tasks.',
+    period: 'Dec 22, 2025–Jan 5, 2026',
+    description: 'Completed a Tech Internship focused on strengthening technical skills through practical tasks and exposure to a professional work environment. The experience helped me grow my problem-solving ability, adaptability, and appreciation for collaboration and precision in technical projects.',
+    reflection: 'I’m grateful to the Geniemode team for their guidance and support. The internship motivated me to keep learning and growing in the tech domain, and I look forward to applying these learnings in future opportunities.',
   },
   {
     company: 'BIT Mesra',
@@ -86,10 +87,27 @@ const experiences = [
     ],
   },
   {
-    company: 'Radisys',
+    company: 'Radisys India Limited',
     short: 'Radisys',
     role: 'Industrial Training Intern',
-    description: 'Trained in networking, 5G (NR architecture, RACH), OSI/TCP-IP, SDLC, and software testing.',
+    description: 'Learned and practically applied concepts in 5G networks, computer networking, backend development, databases, and web technologies. The training covered 5G architecture and RACH, IP addressing, latency, TCP/UDP communication, DNS, ICMP, OSI/TCP-IP, SDLC, and software testing.',
+    projects: [
+      {
+        name: '5G Network Monitoring & Diagnostic Dashboard',
+        description: 'A functional monitoring and diagnostic platform that brought together the concepts learned during the internship.',
+        features: [
+          '5G network device monitoring, device-status tracking, and network alerts',
+          'Network latency monitoring and visualization, with analytics and performance statistics',
+          'Ping/ICMP, TCP, UDP, and DNS diagnostic tools',
+          '5G User Equipment (UE) registration simulation',
+          'Database integration to store and retrieve network data',
+          'REST API communication between the frontend and backend',
+        ],
+        stack: 'Python · Flask · JavaScript · HTML · CSS · MySQL · REST APIs · Chart.js · Git · GitHub',
+      },
+    ],
+    reflection: 'Building the dashboard let me learn a concept and put it into practice right away, showing how networking theory translates into a working application. Along the way, I strengthened my problem-solving, debugging, troubleshooting, analytical thinking, and project-development skills.',
+    gratitude: 'Thank you to the Radisys India Limited team for making this a valuable learning experience. I’m grateful for what I learned and look forward to building on these skills in future projects.',
   },
   {
     company: 'Dream Merchants Club (VIT)',
@@ -245,13 +263,17 @@ function ExperienceCarousel() {
               {active.projects && (
                 <div className="experience-projects">
                   {active.projects.map((project) => (
-                    <div className="experience-project" key={project.name}>
-                      <h4>{project.name}</h4>
-                      <p>{project.description}</p>
-                    </div>
-                  ))}
-                </div>
-              )}
+                  <div className="experience-project" key={project.name}>
+                    <h4>{project.name}</h4>
+                    <p>{project.description}</p>
+                    {project.features && <ul className="experience-feature-list">{project.features.map((feature) => <li key={feature}>{feature}</li>)}</ul>}
+                    {project.stack && <p className="experience-project-stack"><strong>Tools & technologies</strong>{project.stack}</p>}
+                  </div>
+                ))}
+              </div>
+            )}
+            {active.reflection && <p className="experience-follow-up">{active.reflection}</p>}
+            {active.gratitude && <p className="experience-follow-up">{active.gratitude}</p>}
             </div>
           </article>
         </>

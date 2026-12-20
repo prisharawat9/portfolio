@@ -426,7 +426,7 @@ export default function App() {
         <section className="experience section-wrap section-pad" id="experience">
           <Reveal>
             <div className="experience-heading-row">
-              <SectionHeading index="02" eyebrow="WHERE I’VE LEARNED BY DOING" title="Work in" accent="progress." />
+              <SectionHeading index="02" eyebrow="WHERE I’VE LEARNED BY DOING" title="Work" accent="experience." />
               <p className="section-aside">Engineering, research, networks<br />and a little design along the way.</p>
             </div>
             <ExperienceCarousel />

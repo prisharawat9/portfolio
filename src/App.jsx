@@ -13,6 +13,7 @@ import DotField from './components/DotField';
 import FlipCard from './components/FlipCard';
 import SplashCursor from './components/SplashCursor';
 import CircularCarousel from './components/CircularCarousel';
+import FolderFloat from './components/FolderFloat';
 
 const projects = [
   {
@@ -463,9 +464,28 @@ export default function App() {
               <SectionHeading index="03" eyebrow="SELECTED WORK" title="Ideas into" accent="impact." />
               <p className="section-aside">A few things I’ve built<br />and learned along the way.</p>
             </div>
+            <FolderFloat
+              items={projects.map((project) => project.name)}
+              label="My projects"
+              sublabel={`${projects.length} projects`}
+              trigger="hover"
+              closeOnSelect
+              physics
+              drift={0.5}
+              folderColor="#173347"
+              frontColor="#21465b"
+              paperColor="#e9f4f8"
+              itemColor="#e9f4f8"
+              itemTextColor="#102432"
+              labelColor="#f0f8fb"
+              width={260}
+              height={154}
+              radius={14}
+              onSelect={(_, index) => document.getElementById(`project-${String(index + 1).padStart(2, '0')}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' })}
+            />
             <div className="project-grid">
               {projects.map((project) => (
-                <article className={`project-card project-${project.tone}`} key={project.number}>
+                <article className={`project-card project-${project.tone}`} id={`project-${project.number}`} key={project.number}>
                   <div className="project-card-top"><span className="project-number">{project.number} <i /> FEATURED PROJECT</span><span className="project-glyph" aria-hidden="true">{project.glyph}</span></div>
                   <div className="project-title-line"><h3>{project.name}</h3><ArrowUpRight size={17} className="project-arrow" /></div>
                   <p className="project-subtitle">{project.subtitle}</p>

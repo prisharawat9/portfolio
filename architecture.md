@@ -26,6 +26,7 @@ The current visual direction is a midnight-navy developer portfolio with glacier
 - `src/components/FlipCard.jsx`: accessible, configurable 3D flip card with tilt, glare, drag and tap support.
 - `src/App.jsx`: semantic one-page sections and all supplied portfolio content, including the experience data and full-details panel.
 - `src/components/CircularCarousel.jsx`: reusable accessible 3D cylinder carousel with keyboard navigation, drag/swipe, pause controls, responsive autoplay policy and no required image assets.
+- `src/components/FolderFloat.jsx`: accessible hover/focus/tap floating folder listing the four project names, with project selection that scrolls to the matching existing card.
 - `src/index.css`: theme tokens, layout, responsive behavior, circular Experience carousel styling, uncropped portrait badge with a translucent glacier-blue details panel, and reduced-motion styles.
 - `public/prisha.webp`: the full-resolution portrait supplied by the user for the ID badge; used without image modification.
 - No external API, persistence, backend or database is used.

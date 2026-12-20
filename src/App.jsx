@@ -421,7 +421,7 @@ export default function App() {
               shadowOpacity={0.45}
               onFlipChange={flipped => console.log(flipped)}
             />
-            <p className="card-hint"><span className="hint-star">✳</span> Tap / click to flip</p>
+            <p className="card-hint">Tap / click to flip</p>
           </Reveal>
 
           <a className="hero-scroll" href="#about" aria-label="Scroll to about section"><span>SCROLL TO EXPLORE</span><ArrowDown size={14} /></a>

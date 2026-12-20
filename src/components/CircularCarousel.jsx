@@ -206,6 +206,7 @@ export default function CircularCarousel({
         <span className="circular-carousel-edge circular-carousel-edge-right" aria-hidden="true" />
       </div>
 
+      <p className="experience-carousel-hint"><span aria-hidden="true">↔</span> Swipe or drag to see more experiences</p>
       {typeof children === 'function' ? children({ isPaused, motionAllowed }) : children}
     </div>
   );
